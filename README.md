@@ -1,5 +1,8 @@
 # mvpkg
 
+> **mvpkg is retired.** The official Go language server, `gopls`, now moves packages more reliably than mvpkg.
+> In an editor using `gopls`, run [Rename](https://go.dev/gopls/features/transformation#rename) on `p` in the `package p` declaration and enter the new package path. `gopls` moves the files and updates imports.
+
 [![CircleCI](https://circleci.com/gh/vikstrous/mvpkg.svg?style=svg)](https://circleci.com/gh/vikstrous/mvpkg)
 [![codecov](https://codecov.io/gh/vikstrous/mvpkg/branch/master/graph/badge.svg)](https://codecov.io/gh/vikstrous/mvpkg)
 [![GolangCI](https://golangci.com/badges/github.com/vikstrous/mvpkg.svg)](https://golangci.com/r/github.com/vikstrous/mvpkg)
